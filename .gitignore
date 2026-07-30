@@ -1,6 +1,7 @@
 __pycache__
 .env
-.learndata/raw/DataCoSupplyChainDataset.csv
+.learn
+data/raw/DataCoSupplyChainDataset.csv
 data/raw/tokenized_access_logs.csv
 src/supply_chain.db
 venv/
