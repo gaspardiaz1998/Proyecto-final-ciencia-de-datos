@@ -8,20 +8,20 @@ st.set_page_config(page_title="DataCo - Analítica de Supply Chain", layout="wid
 @st.cache_resource
 def cargar_artefactos():
     return {
-        'modelo_rf': joblib.load('models/rf_rentabilidad.pkl'),
-        'kmeans': joblib.load('models/kmeans_segmentacion.pkl'),
-        'scaler_rfm': joblib.load('models/scaler_rfm.pkl'),
-        'onehot_encoder': joblib.load('models/onehot_encoder.pkl'),
-        'encoding_categoria': joblib.load('models/encoding_categoria.pkl'),
-        'encoding_iso3': joblib.load('models/encoding_iso3.pkl'),
-        'media_global': joblib.load('models/media_global_benefit.pkl'),
-        'imputer_gdp': joblib.load('models/imputer_gdp.pkl'),
-        'imputer_inf': joblib.load('models/imputer_inf.pkl'),
-        'categorias_validas': joblib.load('models/categorias_validas.pkl'),
-        'columnas_modelo': joblib.load('models/columnas_modelo.pkl'),
-        'mapa_clusters_segmento': joblib.load('models/mapa_clusters_segmento.pkl'),
-        'mapa_paises': pd.read_csv('models/mapa_paises.csv'),
-        'world_bank': pd.read_csv('models/world_bank.csv'),
+        'modelo_rf': joblib.load('src/models/rf_rentabilidad.pkl'),
+        'kmeans': joblib.load('src/models/kmeans_segmentacion.pkl'),
+        'scaler_rfm': joblib.load('src/models/scaler_rfm.pkl'),
+        'onehot_encoder': joblib.load('src/models/onehot_encoder.pkl'),
+        'encoding_categoria': joblib.load('src/models/encoding_categoria.pkl'),
+        'encoding_iso3': joblib.load('src/models/encoding_iso3.pkl'),
+        'media_global': joblib.load('src/models/media_global_benefit.pkl'),
+        'imputer_gdp': joblib.load('src/models/imputer_gdp.pkl'),
+        'imputer_inf': joblib.load('src/models/imputer_inf.pkl'),
+        'categorias_validas': joblib.load('src/models/categorias_validas.pkl'),
+        'columnas_modelo': joblib.load('src/models/columnas_modelo.pkl'),
+        'mapa_clusters_segmento': joblib.load('src/models/mapa_clusters_segmento.pkl'),
+        'mapa_paises': pd.read_csv('src/models/mapa_paises.csv'),
+        'world_bank': pd.read_csv('src/models/world_bank.csv'),
     }
 
 art = cargar_artefactos()
