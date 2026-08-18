@@ -110,3 +110,7 @@ Para procesar datos, puedes modificar el script app.py para incluir tus pasos de
 Esta plantilla fue construida como parte del [Data Science and Machine Learning Bootcamp](https://4geeksacademy.com/us/coding-bootcamps/datascience-machine-learning) de 4Geeks Academy por [Alejandro Sanchez](https://twitter.com/alesanchezr) y muchos otros contribuyentes. Descubre más sobre [los programas BootCamp de 4Geeks Academy](https://4geeksacademy.com/us/programs) aquí.
 
 Otras plantillas y recursos como este se pueden encontrar en la página de GitHub de la escuela.
+
+## 🚀 Aplicación en Producción
+
+Puedes acceder a la aplicación del proyecto final aquí: [DataCo - Analítica de Supply Chain · Streamlit](https://proyecto-final-ciencia-de-datos-brrdd7tqj7dj2omtwzscsq.streamlit.app/)
